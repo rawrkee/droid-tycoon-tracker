@@ -1,0 +1,10 @@
+{
+  "appId": "com.droidtracker.app",
+  "appName": "Droid Tracker",
+  "webDir": "www",
+  "server": {
+    "url": "https://bigbigdroid.pages.dev",
+    "cleartext": false
+  },
+  "ios": { "contentInset": "always", "backgroundColor": "#070b18" }
+}
